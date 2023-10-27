@@ -103,7 +103,7 @@ START_TEST(test_10_dtf) {
 }
 END_TEST
 
-START_TEST(test_11_dtf){
+START_TEST(test_11_dtf) {
   s21_decimal src = {{1441622361, 2185650278, 2540096633, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -114,7 +114,7 @@ START_TEST(test_11_dtf){
 }
 END_TEST
 
-START_TEST(test_12_dtf){
+START_TEST(test_12_dtf) {
   s21_decimal src = {{1260204763, 1930599436, 1018948910, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -125,7 +125,7 @@ START_TEST(test_12_dtf){
 }
 END_TEST
 
-START_TEST(test_13_dtf){
+START_TEST(test_13_dtf) {
   s21_decimal src = {{440945896, 2989270757, 2116162937, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -136,7 +136,7 @@ START_TEST(test_13_dtf){
 }
 END_TEST
 
-START_TEST(test_14_dtf){
+START_TEST(test_14_dtf) {
   s21_decimal src = {{476225567, 387763913, 860022031, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -147,7 +147,7 @@ START_TEST(test_14_dtf){
 }
 END_TEST
 
-START_TEST(test_15_dtf){
+START_TEST(test_15_dtf) {
   s21_decimal src = {{1142355461, 1603957330, 2077365085, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -158,7 +158,7 @@ START_TEST(test_15_dtf){
 }
 END_TEST
 
-START_TEST(test_16_dtf){
+START_TEST(test_16_dtf) {
   s21_decimal src = {{4174048176, 246126447, 2757273868, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -169,7 +169,7 @@ START_TEST(test_16_dtf){
 }
 END_TEST
 
-START_TEST(test_17_dtf){
+START_TEST(test_17_dtf) {
   s21_decimal src = {{280040355, 2254136012, 4294761935, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -180,7 +180,7 @@ START_TEST(test_17_dtf){
 }
 END_TEST
 
-START_TEST(test_18_dtf){
+START_TEST(test_18_dtf) {
   s21_decimal src = {{3633227677, 2109474689, 2259604218, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -191,7 +191,7 @@ START_TEST(test_18_dtf){
 }
 END_TEST
 
-START_TEST(test_19_dtf){
+START_TEST(test_19_dtf) {
   s21_decimal src = {{425311979, 4186630554, 3448501411, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -202,7 +202,7 @@ START_TEST(test_19_dtf){
 }
 END_TEST
 
-START_TEST(test_20_dtf){
+START_TEST(test_20_dtf) {
   s21_decimal src = {{3984767187, 3592920687, 1616059947, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -213,7 +213,7 @@ START_TEST(test_20_dtf){
 }
 END_TEST
 
-START_TEST(test_21_dtf){
+START_TEST(test_21_dtf) {
   s21_decimal src = {{934996680, 2424378707, 564302038, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -224,7 +224,7 @@ START_TEST(test_21_dtf){
 }
 END_TEST
 
-START_TEST(test_22_dtf){
+START_TEST(test_22_dtf) {
   s21_decimal src = {{509449726, 4273305259, 1219162208, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -235,7 +235,7 @@ START_TEST(test_22_dtf){
 }
 END_TEST
 
-START_TEST(test_23_dtf){
+START_TEST(test_23_dtf) {
   s21_decimal src = {{3080635686, 2848920433, 1126386797, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -246,7 +246,7 @@ START_TEST(test_23_dtf){
 }
 END_TEST
 
-START_TEST(test_24_dtf){
+START_TEST(test_24_dtf) {
   s21_decimal src = {{1142349203, 2635751476, 3684467001, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -257,7 +257,7 @@ START_TEST(test_24_dtf){
 }
 END_TEST
 
-START_TEST(test_25_dtf){
+START_TEST(test_25_dtf) {
   s21_decimal src = {{77214366, 1131274500, 6495270, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -268,7 +268,7 @@ START_TEST(test_25_dtf){
 }
 END_TEST
 
-START_TEST(test_26_dtf){
+START_TEST(test_26_dtf) {
   s21_decimal src = {{3126352557, 1582914862, 1278885041, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -279,7 +279,7 @@ START_TEST(test_26_dtf){
 }
 END_TEST
 
-START_TEST(test_27_dtf){
+START_TEST(test_27_dtf) {
   s21_decimal src = {{1011256444, 1577903687, 66745165, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -290,7 +290,7 @@ START_TEST(test_27_dtf){
 }
 END_TEST
 
-START_TEST(test_28_dtf){
+START_TEST(test_28_dtf) {
   s21_decimal src = {{2607703146, 1498756507, 2332164118, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -301,7 +301,7 @@ START_TEST(test_28_dtf){
 }
 END_TEST
 
-START_TEST(test_29_dtf){
+START_TEST(test_29_dtf) {
   s21_decimal src = {{1702877085, 122792839, 3624517400, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -312,7 +312,7 @@ START_TEST(test_29_dtf){
 }
 END_TEST
 
-START_TEST(test_30_dtf){
+START_TEST(test_30_dtf) {
   s21_decimal src = {{1576256089, 4153968001, 1003291127, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -323,7 +323,7 @@ START_TEST(test_30_dtf){
 }
 END_TEST
 
-START_TEST(test_31_dtf){
+START_TEST(test_31_dtf) {
   s21_decimal src = {{1299399654, 2409512356, 4129963609, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -334,7 +334,7 @@ START_TEST(test_31_dtf){
 }
 END_TEST
 
-START_TEST(test_32_dtf){
+START_TEST(test_32_dtf) {
   s21_decimal src = {{1478723070, 3656140962, 1248378384, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -345,7 +345,7 @@ START_TEST(test_32_dtf){
 }
 END_TEST
 
-START_TEST(test_33_dtf){
+START_TEST(test_33_dtf) {
   s21_decimal src = {{452633964, 494702557, 208270794, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -356,7 +356,7 @@ START_TEST(test_33_dtf){
 }
 END_TEST
 
-START_TEST(test_34_dtf){
+START_TEST(test_34_dtf) {
   s21_decimal src = {{1752175891, 1370607796, 1718299882, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -367,7 +367,7 @@ START_TEST(test_34_dtf){
 }
 END_TEST
 
-START_TEST(test_35_dtf){
+START_TEST(test_35_dtf) {
   s21_decimal src = {{1615757691, 1792205372, 201752385, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -378,7 +378,7 @@ START_TEST(test_35_dtf){
 }
 END_TEST
 
-START_TEST(test_36_dtf){
+START_TEST(test_36_dtf) {
   s21_decimal src = {{294180523, 1102719454, 1993751922, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -389,7 +389,7 @@ START_TEST(test_36_dtf){
 }
 END_TEST
 
-START_TEST(test_37_dtf){
+START_TEST(test_37_dtf) {
   s21_decimal src = {{3547089842, 3471566302, 3736052302, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -400,7 +400,7 @@ START_TEST(test_37_dtf){
 }
 END_TEST
 
-START_TEST(test_38_dtf){
+START_TEST(test_38_dtf) {
   s21_decimal src = {{3707886830, 699367669, 3450837240, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -411,7 +411,7 @@ START_TEST(test_38_dtf){
 }
 END_TEST
 
-START_TEST(test_39_dtf){
+START_TEST(test_39_dtf) {
   s21_decimal src = {{826330222, 1790874597, 3622686649, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -422,7 +422,7 @@ START_TEST(test_39_dtf){
 }
 END_TEST
 
-START_TEST(test_40_dtf){
+START_TEST(test_40_dtf) {
   s21_decimal src = {{759877951, 267314122, 2239002890, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -433,7 +433,7 @@ START_TEST(test_40_dtf){
 }
 END_TEST
 
-START_TEST(test_41_dtf){
+START_TEST(test_41_dtf) {
   s21_decimal src = {{1087751103, 807876404, 1225399299, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -444,7 +444,7 @@ START_TEST(test_41_dtf){
 }
 END_TEST
 
-START_TEST(test_42_dtf){
+START_TEST(test_42_dtf) {
   s21_decimal src = {{1713633026, 3139494182, 45295343, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -455,7 +455,7 @@ START_TEST(test_42_dtf){
 }
 END_TEST
 
-START_TEST(test_43_dtf){
+START_TEST(test_43_dtf) {
   s21_decimal src = {{3006185691, 2520513169, 1521056906, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -466,7 +466,7 @@ START_TEST(test_43_dtf){
 }
 END_TEST
 
-START_TEST(test_44_dtf){
+START_TEST(test_44_dtf) {
   s21_decimal src = {{3686937951, 2541513136, 662530203, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -477,7 +477,7 @@ START_TEST(test_44_dtf){
 }
 END_TEST
 
-START_TEST(test_45_dtf){
+START_TEST(test_45_dtf) {
   s21_decimal src = {{1190361686, 1737489275, 1701952016, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -488,7 +488,7 @@ START_TEST(test_45_dtf){
 }
 END_TEST
 
-START_TEST(test_46_dtf){
+START_TEST(test_46_dtf) {
   s21_decimal src = {{749591094, 1342959965, 1923044561, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -499,7 +499,7 @@ START_TEST(test_46_dtf){
 }
 END_TEST
 
-START_TEST(test_47_dtf){
+START_TEST(test_47_dtf) {
   s21_decimal src = {{4185596303, 2781410676, 2603211067, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -510,7 +510,7 @@ START_TEST(test_47_dtf){
 }
 END_TEST
 
-START_TEST(test_48_dtf){
+START_TEST(test_48_dtf) {
   s21_decimal src = {{264378374, 2467685864, 3211249602, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -521,7 +521,7 @@ START_TEST(test_48_dtf){
 }
 END_TEST
 
-START_TEST(test_49_dtf){
+START_TEST(test_49_dtf) {
   s21_decimal src = {{999281273, 757638086, 3047671143, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -532,7 +532,7 @@ START_TEST(test_49_dtf){
 }
 END_TEST
 
-START_TEST(test_50_dtf){
+START_TEST(test_50_dtf) {
   s21_decimal src = {{2970063504, 4101044067, 2193768321, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -543,7 +543,7 @@ START_TEST(test_50_dtf){
 }
 END_TEST
 
-START_TEST(test_51_dtf){
+START_TEST(test_51_dtf) {
   s21_decimal src = {{920733039, 385737001, 3038916543, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -554,7 +554,7 @@ START_TEST(test_51_dtf){
 }
 END_TEST
 
-START_TEST(test_52_dtf){
+START_TEST(test_52_dtf) {
   s21_decimal src = {{6878601, 749939320, 820038820, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -565,7 +565,7 @@ START_TEST(test_52_dtf){
 }
 END_TEST
 
-START_TEST(test_53_dtf){
+START_TEST(test_53_dtf) {
   s21_decimal src = {{854562459, 2813582453, 2795474200, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -576,7 +576,7 @@ START_TEST(test_53_dtf){
 }
 END_TEST
 
-START_TEST(test_54_dtf){
+START_TEST(test_54_dtf) {
   s21_decimal src = {{986205506, 3537765988, 4039099182, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -587,7 +587,7 @@ START_TEST(test_54_dtf){
 }
 END_TEST
 
-START_TEST(test_55_dtf){
+START_TEST(test_55_dtf) {
   s21_decimal src = {{1670224878, 2748061307, 3788807318, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -598,7 +598,7 @@ START_TEST(test_55_dtf){
 }
 END_TEST
 
-START_TEST(test_56_dtf){
+START_TEST(test_56_dtf) {
   s21_decimal src = {{353504757, 1235988626, 2817339522, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -609,7 +609,7 @@ START_TEST(test_56_dtf){
 }
 END_TEST
 
-START_TEST(test_57_dtf){
+START_TEST(test_57_dtf) {
   s21_decimal src = {{3092744898, 284129324, 1235447399, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -620,7 +620,7 @@ START_TEST(test_57_dtf){
 }
 END_TEST
 
-START_TEST(test_58_dtf){
+START_TEST(test_58_dtf) {
   s21_decimal src = {{1971277513, 2263002992, 3380112387, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -631,7 +631,7 @@ START_TEST(test_58_dtf){
 }
 END_TEST
 
-START_TEST(test_59_dtf){
+START_TEST(test_59_dtf) {
   s21_decimal src = {{1563007219, 718758331, 3999869979, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -642,7 +642,7 @@ START_TEST(test_59_dtf){
 }
 END_TEST
 
-START_TEST(test_60_dtf){
+START_TEST(test_60_dtf) {
   s21_decimal src = {{465128074, 1834659312, 3890803045, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -653,7 +653,7 @@ START_TEST(test_60_dtf){
 }
 END_TEST
 
-START_TEST(test_61_dtf){
+START_TEST(test_61_dtf) {
   s21_decimal src = {{746314621, 2830800578, 2409446793, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -664,7 +664,7 @@ START_TEST(test_61_dtf){
 }
 END_TEST
 
-START_TEST(test_62_dtf){
+START_TEST(test_62_dtf) {
   s21_decimal src = {{3476020821, 1611401566, 3607264598, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -675,7 +675,7 @@ START_TEST(test_62_dtf){
 }
 END_TEST
 
-START_TEST(test_63_dtf){
+START_TEST(test_63_dtf) {
   s21_decimal src = {{1925573584, 3069936046, 719325114, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -686,7 +686,7 @@ START_TEST(test_63_dtf){
 }
 END_TEST
 
-START_TEST(test_64_dtf){
+START_TEST(test_64_dtf) {
   s21_decimal src = {{3955273869, 3723808861, 757609349, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -697,7 +697,7 @@ START_TEST(test_64_dtf){
 }
 END_TEST
 
-START_TEST(test_65_dtf){
+START_TEST(test_65_dtf) {
   s21_decimal src = {{1395571305, 2162954762, 2292760745, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -708,7 +708,7 @@ START_TEST(test_65_dtf){
 }
 END_TEST
 
-START_TEST(test_66_dtf){
+START_TEST(test_66_dtf) {
   s21_decimal src = {{4196442052, 1895877355, 4008760133, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -719,7 +719,7 @@ START_TEST(test_66_dtf){
 }
 END_TEST
 
-START_TEST(test_67_dtf){
+START_TEST(test_67_dtf) {
   s21_decimal src = {{653464615, 2896196663, 3714968720, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -730,7 +730,7 @@ START_TEST(test_67_dtf){
 }
 END_TEST
 
-START_TEST(test_68_dtf){
+START_TEST(test_68_dtf) {
   s21_decimal src = {{284800392, 3811773123, 1144199293, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -741,7 +741,7 @@ START_TEST(test_68_dtf){
 }
 END_TEST
 
-START_TEST(test_69_dtf){
+START_TEST(test_69_dtf) {
   s21_decimal src = {{2178408141, 416035153, 2036393182, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -752,7 +752,7 @@ START_TEST(test_69_dtf){
 }
 END_TEST
 
-START_TEST(test_70_dtf){
+START_TEST(test_70_dtf) {
   s21_decimal src = {{3199066895, 2974425780, 1422761870, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -763,7 +763,7 @@ START_TEST(test_70_dtf){
 }
 END_TEST
 
-START_TEST(test_71_dtf){
+START_TEST(test_71_dtf) {
   s21_decimal src = {{2368377030, 2359502379, 1667213841, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -774,7 +774,7 @@ START_TEST(test_71_dtf){
 }
 END_TEST
 
-START_TEST(test_72_dtf){
+START_TEST(test_72_dtf) {
   s21_decimal src = {{886248410, 94749722, 1183112845, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -785,7 +785,7 @@ START_TEST(test_72_dtf){
 }
 END_TEST
 
-START_TEST(test_73_dtf){
+START_TEST(test_73_dtf) {
   s21_decimal src = {{2195737361, 2263650525, 2247180918, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -796,7 +796,7 @@ START_TEST(test_73_dtf){
 }
 END_TEST
 
-START_TEST(test_74_dtf){
+START_TEST(test_74_dtf) {
   s21_decimal src = {{1172566601, 974958781, 1306277453, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -807,7 +807,7 @@ START_TEST(test_74_dtf){
 }
 END_TEST
 
-START_TEST(test_75_dtf){
+START_TEST(test_75_dtf) {
   s21_decimal src = {{852651954, 3498694, 105070584, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -818,7 +818,7 @@ START_TEST(test_75_dtf){
 }
 END_TEST
 
-START_TEST(test_76_dtf){
+START_TEST(test_76_dtf) {
   s21_decimal src = {{3170293743, 4138461393, 213616374, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -829,7 +829,7 @@ START_TEST(test_76_dtf){
 }
 END_TEST
 
-START_TEST(test_77_dtf){
+START_TEST(test_77_dtf) {
   s21_decimal src = {{3896103486, 3415763795, 1120006273, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -840,7 +840,7 @@ START_TEST(test_77_dtf){
 }
 END_TEST
 
-START_TEST(test_78_dtf){
+START_TEST(test_78_dtf) {
   s21_decimal src = {{959073235, 2960089451, 199283122, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -851,7 +851,7 @@ START_TEST(test_78_dtf){
 }
 END_TEST
 
-START_TEST(test_79_dtf){
+START_TEST(test_79_dtf) {
   s21_decimal src = {{3646184371, 1300676618, 834814660, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -862,7 +862,7 @@ START_TEST(test_79_dtf){
 }
 END_TEST
 
-START_TEST(test_80_dtf){
+START_TEST(test_80_dtf) {
   s21_decimal src = {{2643784502, 655635332, 1895605069, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -873,7 +873,7 @@ START_TEST(test_80_dtf){
 }
 END_TEST
 
-START_TEST(test_81_dtf){
+START_TEST(test_81_dtf) {
   s21_decimal src = {{1110319512, 335527910, 2397442691, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -884,7 +884,7 @@ START_TEST(test_81_dtf){
 }
 END_TEST
 
-START_TEST(test_82_dtf){
+START_TEST(test_82_dtf) {
   s21_decimal src = {{1552527476, 3110399020, 2917496604, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -895,7 +895,7 @@ START_TEST(test_82_dtf){
 }
 END_TEST
 
-START_TEST(test_83_dtf){
+START_TEST(test_83_dtf) {
   s21_decimal src = {{959824755, 933594116, 1566583843, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -906,7 +906,7 @@ START_TEST(test_83_dtf){
 }
 END_TEST
 
-START_TEST(test_84_dtf){
+START_TEST(test_84_dtf) {
   s21_decimal src = {{1323929172, 3550617873, 2364103051, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -917,7 +917,7 @@ START_TEST(test_84_dtf){
 }
 END_TEST
 
-START_TEST(test_85_dtf){
+START_TEST(test_85_dtf) {
   s21_decimal src = {{227363930, 3494943320, 1763882881, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -928,7 +928,7 @@ START_TEST(test_85_dtf){
 }
 END_TEST
 
-START_TEST(test_86_dtf){
+START_TEST(test_86_dtf) {
   s21_decimal src = {{4165381728, 3130034515, 1767858037, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -939,7 +939,7 @@ START_TEST(test_86_dtf){
 }
 END_TEST
 
-START_TEST(test_87_dtf){
+START_TEST(test_87_dtf) {
   s21_decimal src = {{3708135616, 587584276, 303954245, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -950,7 +950,7 @@ START_TEST(test_87_dtf){
 }
 END_TEST
 
-START_TEST(test_88_dtf){
+START_TEST(test_88_dtf) {
   s21_decimal src = {{2583514031, 1207473012, 2966298233, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -961,7 +961,7 @@ START_TEST(test_88_dtf){
 }
 END_TEST
 
-START_TEST(test_89_dtf){
+START_TEST(test_89_dtf) {
   s21_decimal src = {{2493015467, 141889877, 2491244100, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -972,7 +972,7 @@ START_TEST(test_89_dtf){
 }
 END_TEST
 
-START_TEST(test_90_dtf){
+START_TEST(test_90_dtf) {
   s21_decimal src = {{120442121, 2686328400, 2614700540, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -983,7 +983,7 @@ START_TEST(test_90_dtf){
 }
 END_TEST
 
-START_TEST(test_91_dtf){
+START_TEST(test_91_dtf) {
   s21_decimal src = {{3798489775, 2493274604, 1625706739, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -994,7 +994,7 @@ START_TEST(test_91_dtf){
 }
 END_TEST
 
-START_TEST(test_92_dtf){
+START_TEST(test_92_dtf) {
   s21_decimal src = {{1215733917, 3325337169, 2907472777, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1005,7 +1005,7 @@ START_TEST(test_92_dtf){
 }
 END_TEST
 
-START_TEST(test_93_dtf){
+START_TEST(test_93_dtf) {
   s21_decimal src = {{1291235254, 1489863260, 3858226312, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1016,7 +1016,7 @@ START_TEST(test_93_dtf){
 }
 END_TEST
 
-START_TEST(test_94_dtf){
+START_TEST(test_94_dtf) {
   s21_decimal src = {{2025628655, 702597547, 3808805457, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -1027,7 +1027,7 @@ START_TEST(test_94_dtf){
 }
 END_TEST
 
-START_TEST(test_95_dtf){
+START_TEST(test_95_dtf) {
   s21_decimal src = {{947999794, 4097790714, 3665356635, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1038,7 +1038,7 @@ START_TEST(test_95_dtf){
 }
 END_TEST
 
-START_TEST(test_96_dtf){
+START_TEST(test_96_dtf) {
   s21_decimal src = {{3250694030, 2866533706, 910944021, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1049,7 +1049,7 @@ START_TEST(test_96_dtf){
 }
 END_TEST
 
-START_TEST(test_97_dtf){
+START_TEST(test_97_dtf) {
   s21_decimal src = {{2379610323, 1506718779, 1290168709, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -1060,7 +1060,7 @@ START_TEST(test_97_dtf){
 }
 END_TEST
 
-START_TEST(test_98_dtf){
+START_TEST(test_98_dtf) {
   s21_decimal src = {{3204455049, 2735865715, 2677994051, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1071,7 +1071,7 @@ START_TEST(test_98_dtf){
 }
 END_TEST
 
-START_TEST(test_99_dtf){
+START_TEST(test_99_dtf) {
   s21_decimal src = {{780228329, 1133060311, 4270386578, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1082,7 +1082,7 @@ START_TEST(test_99_dtf){
 }
 END_TEST
 
-START_TEST(test_100_dtf){
+START_TEST(test_100_dtf) {
   s21_decimal src = {{1064814912, 3541067644, 2242983608, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -1093,7 +1093,7 @@ START_TEST(test_100_dtf){
 }
 END_TEST
 
-START_TEST(test_101_dtf){
+START_TEST(test_101_dtf) {
   s21_decimal src = {{2612235341, 3453303938, 428255492, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1104,7 +1104,7 @@ START_TEST(test_101_dtf){
 }
 END_TEST
 
-START_TEST(test_102_dtf){
+START_TEST(test_102_dtf) {
   s21_decimal src = {{736786147, 310868528, 2091492899, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -1115,7 +1115,7 @@ START_TEST(test_102_dtf){
 }
 END_TEST
 
-START_TEST(test_103_dtf){
+START_TEST(test_103_dtf) {
   s21_decimal src = {{591331544, 153300766, 164333313, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1126,7 +1126,7 @@ START_TEST(test_103_dtf){
 }
 END_TEST
 
-START_TEST(test_104_dtf){
+START_TEST(test_104_dtf) {
   s21_decimal src = {{1974221118, 1081942668, 3616080156, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -1137,7 +1137,7 @@ START_TEST(test_104_dtf){
 }
 END_TEST
 
-START_TEST(test_105_dtf){
+START_TEST(test_105_dtf) {
   s21_decimal src = {{1770199308, 2370981585, 4041510670, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -1148,7 +1148,7 @@ START_TEST(test_105_dtf){
 }
 END_TEST
 
-START_TEST(test_106_dtf){
+START_TEST(test_106_dtf) {
   s21_decimal src = {{2272075997, 808061714, 1799988150, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1159,7 +1159,7 @@ START_TEST(test_106_dtf){
 }
 END_TEST
 
-START_TEST(test_107_dtf){
+START_TEST(test_107_dtf) {
   s21_decimal src = {{423632070, 675174031, 2604597407, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -1170,7 +1170,7 @@ START_TEST(test_107_dtf){
 }
 END_TEST
 
-START_TEST(test_108_dtf){
+START_TEST(test_108_dtf) {
   s21_decimal src = {{1110962979, 3998571535, 3495164903, 0}};
   float dst;
   set_sign(&src, MINUS);
@@ -1181,7 +1181,7 @@ START_TEST(test_108_dtf){
 }
 END_TEST
 
-START_TEST(test_109_dtf){
+START_TEST(test_109_dtf) {
   s21_decimal src = {{331158185, 4020793535, 4167989884, 0}};
   float dst;
   set_sign(&src, PLUS);
@@ -1192,7 +1192,7 @@ START_TEST(test_109_dtf){
 }
 END_TEST
 
-START_TEST(test_110_dtf){
+START_TEST(test_110_dtf) {
   s21_decimal src = {{2998769325, 1258660246, 3769328406, 0}};
   float dst;
   set_sign(&src, PLUS);

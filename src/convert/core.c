@@ -23,11 +23,15 @@ int s21_from_float_to_decimal(float src, s21_decimal *dst) {
   int sign = get_sign(src);
   // if (src < 0) src = -src;
   src = fabsf(src);
-  if (src > 79228162514264337593543950336.0 || src <= 1e-28) return CONV_ERROR;
+  if (src > 79228162514264337593543950336.0) return CONV_ERROR;
+  if (src < 1e-28) {
+    dst->bits[0] = 0;
+    return CONV_ERROR;
+  }
   s21_decimal tmp = {0};
   char buf[128];
   snprintf(buf, 127, "%.6f", src);
-  
+
   char *dot = strchr(buf, '.');
   char *zero = dot + 6;
   int trail_zero = 0;
@@ -113,13 +117,16 @@ int shift_decimal_right(s21_decimal *deci, int shift) {
 }
 
 int s21_from_decimal_to_float(s21_decimal src, float *dst) {
-  if (dst == NULL) { return CONV_ERROR; }
+  if (dst == NULL) {
+    return CONV_ERROR;
+  }
   int scale = get_scale(src);
-  if (scale > 28) { return CONV_ERROR; }
-
+  if (scale > 28) {
+    return CONV_ERROR;
+  }
 
   long double tmp_result = 0;
-  
+
   for (int i = 0; i < 96; i++) {
     int bit = get_bit(src.bits[i / 32], i % 32);
 
