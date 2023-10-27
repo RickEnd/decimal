@@ -43,35 +43,8 @@ int s21_is_less(s21_decimal a, s21_decimal b) {
 }
 
 int s21_is_greater(s21_decimal a, s21_decimal b) {
-  int signA = get_sign_decimal(a);
-  int signB = get_sign_decimal(b);
-
-  int res = 0;
-  if (signA == PLUS && signB == MINUS)
-    res = 1;
-  else if (signA == signB) {
-    int res_trans = translation(&a, &b);
-    if (res_trans == 1)
-      res = 1;
-    else if (res_trans == 2)
-      res = 0;
-    else if (!signA) {
-      if ((unsigned int)a.bits[2] > (unsigned int)b.bits[2])
-        res = 1;
-      else if ((unsigned int)a.bits[1] > (unsigned int)b.bits[1])
-        res = 1;
-      else if ((unsigned int)a.bits[0] > (unsigned int)b.bits[0])
-        res = 1;
-    } else {
-      if ((unsigned int)a.bits[2] < (unsigned int)b.bits[2])
-        res = 1;
-      else if ((unsigned int)a.bits[1] < (unsigned int)b.bits[1])
-        res = 1;
-      else if ((unsigned int)a.bits[0] < (unsigned int)b.bits[0])
-        res = 1;
-    }
-  }
-  return res;
+  return s21_is_less(b, a);
+  // return !s21_is_less(a, b) && s21_is_not_equal(a, b);
 }
 
 int s21_is_less_or_equal(s21_decimal a, s21_decimal b) {
