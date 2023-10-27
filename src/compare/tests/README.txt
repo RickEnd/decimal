@@ -1,0 +1,1 @@
+ gcc *.c tmp/*.c tests/*.c tests/funcs/*.c -lm `pkg-config --cflags --libs check`

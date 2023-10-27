@@ -1,0 +1,24 @@
+{
+  "files.associations": {
+    "s21_decimal.h": "c",
+    "tests_suite.h": "c",
+    "common.h": "c",
+    "main.h": "c",
+    "convertations.h": "c",
+    "core.h": "c",
+    "math.h": "c",
+    "limits.h": "c",
+    "string.h": "c",
+    "stdlib.h": "c",
+    "stdbool.h": "c",
+    "func.h": "c",
+    "stdio.h": "c",
+    "check.h": "c",
+    "support_func.h": "c",
+    "stdint.h": "c",
+    "stdarg.h": "c",
+    "arithmetic.h": "c",
+    "compare.h": "c"
+  },
+  "C_Cpp.default.compilerPath": "/usr/lib64/ccache/gcc"
+}
