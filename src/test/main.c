@@ -8,12 +8,11 @@ int main() {
   // // dst = -53818
   // // need = -53818.313203
 
-  // s21_decimal dec = {{-1, -1, -1, 0}};
-  // float num;
-  // set_scale(28, &dec);
-  // set_sign(&dec, MINUS);
-  // s21_from_decimal_to_float(dec, &num);
-  // printf("%f", num);
+  // float src = 7.28;
+  // s21_decimal dst;
+
+  // s21_from_float_to_decimal(src, &dst);
+  // printf("%d", dst.bits[0]);
   // return 0;
 
   // ========================

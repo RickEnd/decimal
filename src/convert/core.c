@@ -21,12 +21,13 @@ int s21_from_float_to_decimal(float src, s21_decimal *dst) {
     return CONV_ERROR;
   }
   int sign = get_sign(src);
-  if (src < 0) src = -src;
-  if (src > 79228162514264337593543950336.0) return CONV_ERROR;
+  // if (src < 0) src = -src;
+  src = fabsf(src);
+  if (src > 79228162514264337593543950336.0 || src <= 1e-28) return CONV_ERROR;
   s21_decimal tmp = {0};
   char buf[128];
   snprintf(buf, 127, "%.6f", src);
-
+  
   char *dot = strchr(buf, '.');
   char *zero = dot + 6;
   int trail_zero = 0;
@@ -35,13 +36,13 @@ int s21_from_float_to_decimal(float src, s21_decimal *dst) {
     zero--;
   }
   int lenfract = 6 - trail_zero;
-  double dtmp = atof(buf);
+  long double dtmp = atof(buf);
   dtmp *= pow(10, lenfract);
   dtmp = (double)truncl(dtmp);
 
   int ind = 0;
   while (dtmp >= 1) {
-    double b = fmodl(dtmp, 2);
+    long double b = fmodl(dtmp, 2);
     b = round(b);
     int ib = (int)b;
 
@@ -50,7 +51,7 @@ int s21_from_float_to_decimal(float src, s21_decimal *dst) {
     }
 
     dtmp /= 2.0;
-    dtmp = trunc(dtmp);
+    dtmp = truncl(dtmp);
     ind++;
   }
 
