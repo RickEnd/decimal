@@ -1,6 +1,6 @@
 .PHONY: all clean test s21_string.a gcov_report
 
-COVERAGE= --coverage
+COVERAGE= #--coverage
 ASAN= #-fsanitize=address
 CC= gcc #-g
 CFLAGS= -Wall -Wextra -Werror -std=c11 $(ASAN)
