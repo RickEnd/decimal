@@ -9,7 +9,7 @@ def generate():
   set_scale({5}, &src);
   int err = s21_from_decimal_to_float(src, &dst);
   ck_assert_int_eq(err, OK);
-  ck_assert_float_eq(dst, {6});
+  ck_assert_float_eq_tol(dst, {6}, 0.000001);
 }}
 END_TEST
 

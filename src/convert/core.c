@@ -91,39 +91,43 @@ int s21_from_decimal_to_int(s21_decimal src, int *dst) {
   return OK;
 }
 
+int shift_decimal_right(s21_decimal *deci, int shift) {
+  int res = 0;
+  int unzero = s21_unzero_decimal(*deci);
+  if ((unzero - shift) < 0)
+    res = 1;
+  else {
+    while (shift > 0) {
+      int carry = s21_get_bit(*deci, 64);
+      deci->bits[2] = deci->bits[2] >> 1;
+      int carry_bit = s21_get_bit(*deci, 32);
+      deci->bits[1] = deci->bits[1] >> 1;
+      if (carry) s21_set_bit(deci, 63, 1);
+      deci->bits[0] = deci->bits[0] << 1;
+      if (carry_bit) s21_set_bit(deci, 31, 1);
+      shift--;
+    }
+  }
+  return res;
+}
+
 int s21_from_decimal_to_float(s21_decimal src, float *dst) {
-  if (dst == NULL) {
-    return CONV_ERROR;
-  }
+  if (dst == NULL) { return CONV_ERROR; }
   int scale = get_scale(src);
-  if (scale > 28) {
-    return CONV_ERROR;
+  if (scale > 28) { return CONV_ERROR; }
+
+
+  long double tmp_result = 0;
+  
+  for (int i = 0; i < 96; i++) {
+    int bit = get_bit(src.bits[i / 32], i % 32);
+
+    if (bit) tmp_result += powl(2, i);
   }
 
-  int sign_res = get_sign_decimal(src);
-  set_sign(&src, PLUS);
-  s21_decimal tmp_int = src;
-  set_scale(0, &tmp_int);
-  for (int i = 0; i < scale; i++) {
-    s21_div_mantissa_10(&tmp_int);
-  }
-  s21_decimal tmp_fract;
-  s21_sub(src, tmp_int, &tmp_fract);
-
-  double tmp_dint = 0;
-  double tmp_dfract = 0;
-
-  for (int i = 0; i < 95; i++) {
-    int bit_i = get_bit(tmp_int.bits[i / 32], i % 32);
-    int bit_f = get_bit(tmp_fract.bits[i / 32], i % 32);
-
-    if (bit_i) tmp_dint += pow(2, i);
-    if (bit_f) tmp_dfract += pow(2, i);
-  }
-
-  double tmp_full = tmp_dint + tmp_dfract / pow(10, scale);
-  *dst = (float)tmp_full;
-  if (sign_res == MINUS) {
+  tmp_result /= powl(10, scale);
+  *dst = (float)tmp_result;
+  if (get_sign_decimal(src) == MINUS) {
     *dst = -*dst;
   }
   return OK;

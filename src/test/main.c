@@ -3,6 +3,21 @@
 #include <check.h>
 
 int main() {
+  // // {{1552527476, 3110399020, 2917496604, 0}};
+  // // scale = 24, sign = MINUS
+  // // dst = -53818
+  // // need = -53818.313203
+
+  // s21_decimal dec = {{-1, -1, -1, 0}};
+  // float num;
+  // set_scale(28, &dec);
+  // set_sign(&dec, MINUS);
+  // s21_from_decimal_to_float(dec, &num);
+  // printf("%f", num);
+  // return 0;
+
+  // ========================
+
   int result = 0;
   SRunner *runner = srunner_create(suite_create("s21_decimal"));
   srunner_add_suite(runner, suite_convertations());
@@ -11,7 +26,6 @@ int main() {
   srunner_add_suite(runner, suite_arithmetic());
 
   srunner_run_all(runner, CK_NORMAL);
-
   result = srunner_ntests_failed(runner) > 0;
   srunner_free(runner);
   return result;

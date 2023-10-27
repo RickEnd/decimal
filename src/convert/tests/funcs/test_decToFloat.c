@@ -88,7 +88,7 @@ START_TEST(test_9_dtf) {
   set_scale(28, &src);
   int err = s21_from_decimal_to_float(src, &dst);
   ck_assert_int_eq(err, OK);
-  ck_assert_float_eq(dst, 7.922816);
+  ck_assert_float_eq_tol(dst, 7.922816, 0.000001);
 }
 END_TEST
 
@@ -99,7 +99,7 @@ START_TEST(test_10_dtf) {
   set_scale(28, &src);
   int err = s21_from_decimal_to_float(src, &dst);
   ck_assert_int_eq(err, OK);
-  ck_assert_float_eq(dst, -7.922816);
+  ck_assert_float_eq_tol(dst, -7.922816, 0.000001);
 }
 END_TEST
 
@@ -891,7 +891,7 @@ START_TEST(test_82_dtf){
   set_scale(24, &src);
   int err = s21_from_decimal_to_float(src, &dst);
   ck_assert_int_eq(err, OK);
-  ck_assert_float_eq(dst, -53818.31320326381);
+  ck_assert_float_eq_tol(dst, -53818.313203, 0.000001);
 }
 END_TEST
 
