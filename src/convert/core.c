@@ -65,6 +65,64 @@ int s21_from_float_to_decimal(float src, s21_decimal *dst) {
   return OK;
 }
 
+typedef struct {
+  int mantis;
+  int exp;
+  int mantis_sign;
+  int mul_mantis_by;
+  int exp_sign;
+} mant_exp;
+
+int s21_from_float_to_decimal(float source, s21_decimal *dst) {
+  if (dst == NULL) return 1;
+  memset(dst->bits, 0, sizeof(dst->bits));
+  if (isinf(source) || isnan(source) || fabs(source) > 79228162514264337593543950336.0 ||
+      (fabs(source) > 0 && fabs(source) < 1e-28))
+    return 1;
+  char str[20] = {0};
+  sprintf(str, "%e", source);
+  mant_exp temp = {0};
+  parse_string_for_ftd(str, &temp);
+  dst->bits[0] = temp.mantis;
+  set_sign(dst, temp.mantis_sign);
+  while (temp.exp > 28) {
+    s21_div_mantissa_10(dst);
+    temp.exp--;
+  }
+  while (temp.exp < 0) {
+    s21_mul10(dst);
+    temp.exp++;
+  }
+  set_scale(temp.exp, dst);
+  return 0;
+}
+
+void parse_float_mant_exp(char *str, mant_exp *temp) {
+  int i = strlen(str) - 1, numlen = 0, meaningless_zeroes = 1;
+  temp->mul_mantis_by = -1;
+  while (str[i] != '+' && str[i] != '-') {
+    temp->exp += (str[i] - '0') * pow(10, numlen++);
+    i--;
+  }
+  temp->exp = str[i] == '+' ? -temp->exp : temp->exp;
+  i -= 2, numlen = 0;
+  while (i >= 0) {
+    if (str[i] == '-')
+      temp->mantis_sign = 1;
+    else if (str[i] == '.')
+      ;
+    else if (meaningless_zeroes && str[i] == '0')
+      ;
+    else {
+      meaningless_zeroes = 0, temp->mul_mantis_by++;
+      temp->mantis += (str[i] - '0') * pow(10, numlen++);
+    }
+    i--;
+  }
+  temp->exp += temp->mul_mantis_by;
+}
+
+
 int s21_from_decimal_to_int(s21_decimal src, int *dst) {
   if (dst == NULL) {
     return CONV_ERROR;
@@ -139,4 +197,6 @@ int s21_from_decimal_to_float(s21_decimal src, float *dst) {
     *dst = -*dst;
   }
   return OK;
+  
 }
+

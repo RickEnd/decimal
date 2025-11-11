@@ -19,7 +19,8 @@
     "stdarg.h": "c",
     "arithmetic.h": "c",
     "compare.h": "c",
-    "s21_utils.h": "c"
+    "s21_utils.h": "c",
+    "cmath": "c"
   },
   "C_Cpp.default.compilerPath": "/usr/lib64/ccache/gcc"
 }
